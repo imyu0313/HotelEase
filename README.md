@@ -1,6 +1,8 @@
-﻿# Hotel Reservation App
+﻿# HotelEase
 
-A Flutter application for hotel discovery and reservation workflows. This repository contains the mobile app code and related assets.
+A Flutter hotel booking app developed by a university team. It supports hotel discovery, Firebase authentication and data, Stripe payments, and rich media experiences including videos, 3D room models and panoramas.
+
+一个由大学小组开发的 Flutter 酒店预订应用，支持酒店浏览与预订、Firebase 登录与数据存储、Stripe 支付，以及视频、3D 房间模型和全景等富媒体体验。
 
 ## Highlights
 
